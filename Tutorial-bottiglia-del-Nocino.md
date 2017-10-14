@@ -18,6 +18,7 @@
 Inseriamo le 3 immagini di riferimento all'interno dello spazio di lavoro, posizionandole come mostrato nell'immagine.
 
 Assicuriamoci di averle disposte in modo da poter avere il solido centrato all'origine.
+![imm1](http://it.tinypic.com/r/34nio1j/9)
 
 ## 2. Creazione del solido di partenza.
 
