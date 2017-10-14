@@ -8,6 +8,7 @@
 * **L**: vista left
 * **W**: move
 * **R**: scale
+* _swift loop_ a cui ho assegnato la mia hot key **Shift+S**
 * _edit poly_ modifier
 * _turbosmooth_ modifier
 * _extrude_
@@ -38,4 +39,10 @@ Procediamo dunque a scalare il nostro cilindro in modo da avere una corrisponden
 Premere **R** che attiverà la funzione _scale_, e scalare uniformemente il solido mantenendo le sue proporzioni. Si consiglia di effettuare l'operazione con vista dall'alto premendo **T**, che attiva la vista _top_.
 
 Sistemiamo l'altezza del cilindro facendo in modo che corrisponda all'inizio del collo nell'immagine frontale dalla visualizzazione _front_, comando **F**.
-Selezioniamo la funzione _polygon_ del nostro modifier premendo **4**, selezioniamo la faccia superiore del nostro solido, premiamo **W** per attivare la modalità _move_ 
+Selezioniamo la funzione _polygon_ del nostro modifier premendo **4**, selezioniamo la faccia superiore del nostro solido, premiamo **W** per attivare la modalità _move_ ed estrudiamo la faccia lungo l'asse z trascinando con il mouse lungo la freccia blu del pivot fino a raggiungere l'altezza desiderata.
+
+## 4. Separo la parte del collo da quella del corpo.
+
+Dato che il collo della bottiglia ha una forma circolare e il corpo no, devo separare le due parti per modificare la forma del corpo liberamente senza compromettere la forma regolare che mi servirà per modellare il collo.
+
+Aggiungo un nuovo loop con la funzione _swift loop_ per cui io ho impostato una hot key, **Shift+S**
