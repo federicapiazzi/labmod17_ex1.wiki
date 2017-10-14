@@ -17,27 +17,37 @@ Inseriamo le 3 immagini di riferimento all'interno dello spazio di lavoro, posiz
 
 Assicuriamoci di averle disposte in modo da poter avere il solido centrato all'origine.
 
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/1%20m.png?raw=true)
+
 ## 2. Creazione del solido di partenza.
 
 Inseriamo un cilindro assicurandoci che i suoi _height segments_ siano pari a 1 e i suoi lati, o _sides_, siano pari a 16. In questo momento la sua altezza e il suo raggio non importanti, perché li andremo a modificare in seguito.
 
 Posizioniamolo all'origine assicurandoci che le sue coordinate siano uguali a (0;0;0) nella barra in basso a destra del nostro spazio di lavoro.
 
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/2%20m.png?raw=true)
+
 ## 3. Modifica del solido di partenza.
 
 Per facilitare la modellazione, procediamo a rendere il nostro solido trasparente premendo **Alt+X**. 
 > Se l'operazione non va a buon fine, cliccare sull'oggetto con il tasto destro, selezionare _object properties_ e assicurarsi che le nell'area _display properties_ sia selezionato _by object_ e non _by layer_, e che _see-through_ sia spuntato.
 
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/3_object%20prop.PNG?raw=true)
+
 Procediamo dunque alla modifica del solido.
 Dopo aver selezionato il solido, premiamo **X** e digitiamo all'interno della casella che compare _convert to editable poly_ e lo andiamo a cliccare, quindi premiamo nuovamente **X** e digitiamo _edit poly_.
 > Questa operazione non è strettamente necessaria perché _edit poly_ ha le stesse funzioni di _editable poly_, ma è consigliata in quanto ci permette di tornare al nostro solido iniziale in caso di errori, poiché basta eliminare il modifier per eliminare tutte le azioni compiute al suo interno e tornare allo stato di modellazione precedente. Consiglio di agiungere un _edit poly_ modifier all'inizio di ogni passaggio del tutorial.
 
-Procediamo dunque a scalare il nostro cilindro in modo da avere una corrispondenza tra la larghezza del solido e quella della bottiglia visibile nell'immagine. 
+Ora andiamo a scalare il nostro cilindro in modo da avere una corrispondenza tra la larghezza del solido e quella della bottiglia visibile nell'immagine. 
 
 Premere **R** che attiverà la funzione _scale_, e scalare uniformemente il solido mantenendo le sue proporzioni. Si consiglia di effettuare l'operazione con vista dall'alto premendo **T**, che attiva la vista _top_.
 
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/3_%20scalo%20solido.PNG?raw=true)
+
 Sistemiamo l'altezza del cilindro facendo in modo che corrisponda all'inizio del collo nell'immagine frontale dalla visualizzazione _front_, comando **F**.
 Selezioniamo la funzione _polygon_ del nostro modifier premendo **4**, selezioniamo la faccia superiore del nostro solido, premiamo **W** per attivare la modalità _move_ ed estrudiamo la faccia lungo l'asse z trascinando con il mouse lungo la freccia blu del pivot fino a raggiungere l'altezza desiderata.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/3altezza%20giusta%20trasparente.PNG?raw=true)
 
 ## 4. Separo la parte del collo da quella del corpo.
 
@@ -45,17 +55,27 @@ Dato che il collo della bottiglia ha una forma circolare e il corpo no, devo sep
 
 Aggiungo un nuovo loop con la funzione _swift loop_ per cui io ho impostato una hot key, **Shift+S**, e lo posiziono come mostrato nella figura, nella parte alta del cilindro.
 
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/4_nuovo%20loop.PNG?raw=true)
+
 Infine uso nuovamente il comando scala (**R**) per restringere uniformemente il collo della bottiglia dopo aver selezionato la faccia superiore del cilindro (nella modalità _polygon_ selezionabile con **4**), assicurandomi di rispettare le dimensioni del collo visualizzando il modello dall'alto con **T**.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/4_restringo%20collo.PNG?raw=true) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/4_restringo%20collo%20prospettiva.PNG?raw=true)
 
 ## 5. Modifico la parte inferiore del solido per creare il corpo.
 
 In questo passaggio andremo a modificare la forma del solido in modo che i suoi lati seguano il contorno della figura della bottiglia vista dall'alto. 
 
-Per prima cosa premiamo **T** per poter lavorare dall'alto. Premiamo dunque **1** per visualizzare i vertici della figura, e andiamo a selezionare 4 vertici del solido speculari rispetto alla metà della bottiglia, come mostrato nella figura qui sotto.
+Per prima cosa premiamo **T** per poter lavorare dall'alto. Premiamo dunque **1** per visualizzare i vertici della figura, e andiamo a selezionare 4 vertici del solido speculari rispetto alla metà della bottiglia, come mostrato nella figura qui sotto a sinistra.
 
 E' molto importante che si lavori selezionando sempre 4 vertici in questo modo per preservare la simmetria della bottiglia.
 
-Procediamo dunque scalando i vertici, questa volta in modo non uniforme, per seguire la forma della bottiglia. Premiamo **R** e procediamo a deformare il cilindro trascinando 
+Procediamo dunque scalando i vertici, questa volta in modo non uniforme, per seguire la forma della bottiglia. Premiamo **R** e procediamo a deformare il cilindro premendo sugli assi X e Y del gizmo e trascinando il mouse fino ad ottenere un risultato simile a quello mostrato nell'immagine sotto a destra.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/5_selezione%20vertici.PNG?raw=true) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/5_scalo%20vertici.PNG?raw=true)
+
+
+
+
 
 
 
