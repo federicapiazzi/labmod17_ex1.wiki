@@ -45,4 +45,6 @@ Selezioniamo la funzione _polygon_ del nostro modifier premendo **4**, selezioni
 
 Dato che il collo della bottiglia ha una forma circolare e il corpo no, devo separare le due parti per modificare la forma del corpo liberamente senza compromettere la forma regolare che mi servirà per modellare il collo.
 
-Aggiungo un nuovo loop con la funzione _swift loop_ per cui io ho impostato una hot key, **Shift+S**
+Aggiungo un nuovo loop con la funzione _swift loop_ per cui io ho impostato una hot key, **Shift+S**, e lo posiziono come mostrato nella figura, nella parte alta del cilindro.
+
+
