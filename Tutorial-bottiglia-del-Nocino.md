@@ -1,6 +1,17 @@
 
 # Tutorial per modellare una bottiglia del Nocino.
 
+## Hot keys e comandi principali utilizzati.
+
+* **T**: vista top
+* **F**: vista front
+* **L**: vista left
+* **W**: move
+* **R**: scale
+* _edit poly_ modifier
+* _turbosmooth_ modifier
+* _extrude_
+
 ## 1. Preparazione dell'area di lavoro.
 
 Inseriamo le 3 immagini di riferimento all'interno dello spazio di lavoro, posizionandole come mostrato nell'immagine.
@@ -23,6 +34,8 @@ Nell'area di modifica del solido, selezioniamo il modifier _edit poly_.
 > Questa operazione non è strettamente necessaria perché _edit poly_ ha le stesse funzioni di _editable poly_, ma è consigliata in quanto ci permette di tornare al nostro solido iniziale in caso di errori, poiché basta eliminare il modifier per eliminare tutte le azioni compiute al suo interno e tornare allo stato di modellazione precedente.
 
 Procediamo dunque a scalare il nostro cilindro in modo da avere una corrispondenza tra la larghezza del solido e quella della bottiglia visibile nell'immagine. 
-Premere **R** che attiverà la funzione _scale_, e scalare il nostro solido Si consiglia di effettuare l'operazione con vista dall'alto premendo **T**, che attiva la vista _top_.
 
-_polygon_ premendo **4**, dunque selezioniamo la faccia superiore del nostro solido e lo 
+Premere **R** che attiverà la funzione _scale_, e scalare uniformemente il solido mantenendo le sue proporzioni. Si consiglia di effettuare l'operazione con vista dall'alto premendo **T**, che attiva la vista _top_.
+
+Sistemiamo l'altezza del cilindro facendo in modo che corrisponda all'inizio del collo nell'immagine frontale dalla visualizzazione _front_, comando **F**.
+Selezioniamo la funzione _polygon_ del nostro modifier premendo **4**, selezioniamo la faccia superiore del nostro solido, premiamo **W** per attivare la modalità _move_ 
