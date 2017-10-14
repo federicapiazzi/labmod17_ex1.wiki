@@ -73,9 +73,10 @@ Procediamo dunque scalando i vertici, questa volta in modo non uniforme, per seg
 
 ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/5_selezione%20vertici.PNG?raw=true) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/5_scalo%20vertici.PNG?raw=true)
 
+Procedo in questo modo per tutti i vertici, selezionandone sempre 4 alla volta, fino ad ottenere un risultato come quello mostrato nell'immagine qui sotto.
 
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/5_risultato.PNG?raw=true)
 
-
-
+## 6. Definizione della forma del corpo.
 
 
