@@ -1,12 +1,28 @@
 
 # Tutorial per modellare una bottiglia del Nocino.
 
-## Step 1
-### Preparazione dell'area di lavoro.
+## 1. Preparazione dell'area di lavoro.
 
 Inseriamo le 3 immagini di riferimento all'interno dello spazio di lavoro, posizionandole come mostrato nell'immagine.
 
-Assicurarsi di averle disposte in modo da poter avere il solido centrato all'origine.
+Assicuriamoci di averle disposte in modo da poter avere il solido centrato all'origine.
 
+## 2. Creazione del solido di partenza.
 
-Inseriamo un cilindro di 16 lati, posizionandolo all'origine (0;0;0).
+Inseriamo un cilindro assicurandoci che i suoi _height segments_ siano pari a 1 e i suoi lati, o _sides_, siano pari a 16. In questo momento la sua altezza e il suo raggio non importanti, perché li andremo a modificare in seguito.
+
+Posizioniamolo all'origine assicurandoci che le sue coordinate siano uguali a (0;0;0) nella barra in basso a destra del nostro spazio di lavoro.
+
+## 3. Modifica del solido di partenza.
+
+Per facilitare la modellazione, procediamo a rendere il nostro solido trasparente premendo **Alt+X**. 
+> Se l'operazione non va a buon fine, cliccare sull'oggetto con il tasto destro, selezionare _object properties_ e assicurarsi che le nell'area _display properties_ sia selezionato _by object_ e non _by layer_, e che _see-through_ sia spuntato.
+
+Procediamo dunque alla modifica del solido: clicchiamo con tasto destro sull'oggetto e selezioniamo _convert to:_ e poi _convert to editable poly_. 
+Nell'area di modifica del solido, selezioniamo il modifier _edit poly_. 
+> Questa operazione non è strettamente necessaria perché _edit poly_ ha le stesse funzioni di _editable poly_, ma è consigliata in quanto ci permette di tornare al nostro solido iniziale in caso di errori, poiché basta eliminare il modifier per eliminare tutte le azioni compiute al suo interno e tornare allo stato di modellazione precedente.
+
+Procediamo dunque a scalare il nostro cilindro in modo da avere una corrispondenza tra la larghezza del solido e quella della bottiglia visibile nell'immagine. 
+Premere **R** che attiverà la funzione _scale_, e scalare il nostro solido Si consiglia di effettuare l'operazione con vista dall'alto premendo **T**, che attiva la vista _top_.
+
+_polygon_ premendo **4**, dunque selezioniamo la faccia superiore del nostro solido e lo 
