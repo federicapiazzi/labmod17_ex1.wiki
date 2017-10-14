@@ -1,6 +1,3 @@
-
-# Tutorial per modellare una bottiglia del Nocino.
-
 ## Hot keys e comandi principali utilizzati.
 
 * **T**: vista top
