@@ -5,6 +5,7 @@
 * **L**: vista left
 * **W**: move
 * **R**: scale
+* **X**: cerca comando
 * _swift loop_ a cui ho assegnato la mia hot key **Shift+S**
 * _edit poly_ modifier
 * _turbosmooth_ modifier
@@ -27,9 +28,9 @@ Posizioniamolo all'origine assicurandoci che le sue coordinate siano uguali a (0
 Per facilitare la modellazione, procediamo a rendere il nostro solido trasparente premendo **Alt+X**. 
 > Se l'operazione non va a buon fine, cliccare sull'oggetto con il tasto destro, selezionare _object properties_ e assicurarsi che le nell'area _display properties_ sia selezionato _by object_ e non _by layer_, e che _see-through_ sia spuntato.
 
-Procediamo dunque alla modifica del solido: clicchiamo con tasto destro sull'oggetto e selezioniamo _convert to:_ e poi _convert to editable poly_. 
-Nell'area di modifica del solido, selezioniamo il modifier _edit poly_. 
-> Questa operazione non è strettamente necessaria perché _edit poly_ ha le stesse funzioni di _editable poly_, ma è consigliata in quanto ci permette di tornare al nostro solido iniziale in caso di errori, poiché basta eliminare il modifier per eliminare tutte le azioni compiute al suo interno e tornare allo stato di modellazione precedente.
+Procediamo dunque alla modifica del solido.
+Dopo aver selezionato il solido, premiamo **X** e digitiamo all'interno della casella che compare _convert to editable poly_ e lo andiamo a cliccare, quindi premiamo nuovamente **X** e digitiamo _edit poly_.
+> Questa operazione non è strettamente necessaria perché _edit poly_ ha le stesse funzioni di _editable poly_, ma è consigliata in quanto ci permette di tornare al nostro solido iniziale in caso di errori, poiché basta eliminare il modifier per eliminare tutte le azioni compiute al suo interno e tornare allo stato di modellazione precedente. Consiglio di agiungere un _edit poly_ modifier all'inizio di ogni passaggio del tutorial.
 
 Procediamo dunque a scalare il nostro cilindro in modo da avere una corrispondenza tra la larghezza del solido e quella della bottiglia visibile nell'immagine. 
 
@@ -47,6 +48,14 @@ Aggiungo un nuovo loop con la funzione _swift loop_ per cui io ho impostato una 
 Infine uso nuovamente il comando scala (**R**) per restringere uniformemente il collo della bottiglia dopo aver selezionato la faccia superiore del cilindro (nella modalità _polygon_ selezionabile con **4**), assicurandomi di rispettare le dimensioni del collo visualizzando il modello dall'alto con **T**.
 
 ## 5. Modifico la parte inferiore del solido per creare il corpo.
+
+In questo passaggio andremo a modificare la forma del solido in modo che i suoi lati seguano il contorno della figura della bottiglia vista dall'alto. 
+
+Per prima cosa premiamo **T** per poter lavorare dall'alto. Premiamo dunque **1** per visualizzare i vertici della figura, e andiamo a selezionare 4 vertici del solido speculari rispetto alla metà della bottiglia, come mostrato nella figura qui sotto.
+
+E' molto importante che si lavori selezionando sempre 4 vertici in questo modo per preservare la simmetria della bottiglia.
+
+Procediamo dunque scalando i vertici, questa volta in modo non uniforme, per seguire la forma della bottiglia. Premiamo **R** e procediamo a deformare il cilindro trascinando 
 
 
 
