@@ -18,7 +18,6 @@
 Inseriamo le 3 immagini di riferimento all'interno dello spazio di lavoro, posizionandole come mostrato nell'immagine.
 
 Assicuriamoci di averle disposte in modo da poter avere il solido centrato all'origine.
-![imm1](http://it.tinypic.com/r/34nio1j/9)
 
 ## 2. Creazione del solido di partenza.
 
@@ -47,5 +46,10 @@ Selezioniamo la funzione _polygon_ del nostro modifier premendo **4**, selezioni
 Dato che il collo della bottiglia ha una forma circolare e il corpo no, devo separare le due parti per modificare la forma del corpo liberamente senza compromettere la forma regolare che mi servirà per modellare il collo.
 
 Aggiungo un nuovo loop con la funzione _swift loop_ per cui io ho impostato una hot key, **Shift+S**, e lo posiziono come mostrato nella figura, nella parte alta del cilindro.
+
+Infine uso nuovamente il comando scala (**R**) per restringere uniformemente il collo della bottiglia dopo aver selezionato la faccia superiore del cilindro (nella modalità _polygon_ selezionabile con **4**), assicurandomi di rispettare le dimensioni del collo visualizzando il modello dall'alto con **T**.
+
+## 5. Modifico la parte inferiore del solido per creare il corpo.
+
 
 
