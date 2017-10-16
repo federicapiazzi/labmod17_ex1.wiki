@@ -79,4 +79,8 @@ Procedo in questo modo per tutti i vertici, selezionandone sempre 4 alla volta, 
 
 ## 6. Definizione della forma del corpo.
 
+In questo passaggio andremo a definire la forma del corpo della bottiglia ulteriormente, aggiungendo nuovi loops con il comando _swift loop_ a cui ho impostato hot key **Shift+S** e scalandoli per raggiungere la forma desiderata.
 
+Sarà necessario alternare la vista frontale **F** e quella laterale sinistra **L**.
+
+Procediamo quindi come nelle immagini qui sotto: mettiamo la vista frontale e aggiungiamo uno swift loop, selezioniamo il comando scala con **R**, 
