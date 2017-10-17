@@ -103,7 +103,7 @@ Dato che non abbiamo ancora il solido su cui lavorare, procediamo selezionando l
 
 ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/7_%20estrudo%20collo.PNG) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/7_collo%20e%20tappo.PNG)
 
-La bottiglia modellata finora si presenta in questo modo dopo aver applicato il _turbosmooth_:
+La bottiglia modellata finora si presenta in questo modo dopo aver applicato il _turbosmooth_ dandogli due iterazioni:
 
 ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/8_risultato%20semplice.PNG)
 
@@ -112,3 +112,35 @@ La bottiglia modellata finora si presenta in questo modo dopo aver applicato il 
 Il risultato ottenuto finora è già una rappresentazione abbastanza accurata e fedele della bottiglia del Nocino, come si può vedere nell'immagine a sinistra. Dalle foto non è ben evidente, ma nella realtà si può osservare che il tappo ha delle piccole sporgenze che ho deciso di provare a realizzare. Ho quindi modellato a parte il nuovo tappo più dettagliato e lo ho poi scalato e posizionato al suo posto, eliminando il vecchio tappo (foto a destra).
 
 ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/8_collo%20semplice.PNG) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/8_tappo%20complesso.PNG)
+
+Iniziamo inserendo in un punto a caso (in modo che non si sovrapponga alla bottiglia) un cilindro di dimensioni a piacere con 48 lati. 
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/11_cilindro%2048%20lati.PNG)
+
+Lo trasformiamo in una _editable poly_, procediamo eliminando tutte le facce tranne due verticali, selezioniamo una delle due (modalità _polygon_), eseguiamo una operazione _bevel_ per dare la forma desiderata, e aggiungiamo un suppost loop come mostrato.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/12_a.PNG) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/12_b.PNG) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/12_c.PNG)
+
+Attiviamo l'_angle snap_ e modifichiamo l'ampiezza dell'angolo a 15°. Procediamo dunque premendo **E** per ruotare, e tenendo premuto **Shift** trasciniamo l'oggetto per far comparire la finestra _clone options_, e ci assicuriamo che siano elezionate le opzioni mostrate nell'immagine sottostante per clonarlo 23 volte. 
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/13_angle%20snap.PNG?raw=true) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/13_copia.PNG) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/13_copia%2023%20volte.PNG)
+
+In modalità _border_ selezioniamo i due buchi e li riempiamo con _cap_. Dopodichè procediamo aggiungendo due support edges in alto e in basso con _swift loop_.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/14_cap%20e%20support%20loops.PNG)
+
+`Nel caso in cui l'operazione _cap_ non vada a buon fine, procediamo selezionando tutti i vertici e utilizziamo _weld_, partendo da un valore basso ed aumentandolo mano a mano fino a poco prima di cambiare la forma del solido, per unire i vertici che stanno creando problemi. ` 
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/14_problema%20risolto.PNG)
+
+Dopo aver selezionato la faccia superiore, andiamo a rendere più complessa la geometria della parte superiore del tappo con _inset_.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/15_inset.PNG) 
+
+Applichiamo il modifier _turbosmooth_ dando due iterazioni.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/16_turbosmooth.PNG)
+
+Non resta che posizionare e scalare adeguatamente il tappo, avendo cura di eliminarne la vecchia versione.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/40_finale.PNG)
