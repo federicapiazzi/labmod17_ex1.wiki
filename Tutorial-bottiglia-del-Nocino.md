@@ -83,4 +83,17 @@ In questo passaggio andremo a definire la forma del corpo della bottiglia ulteri
 
 Sarà necessario alternare la vista frontale **F** e quella laterale sinistra **L**.
 
-Procediamo quindi come nelle immagini qui sotto: mettiamo la vista frontale e aggiungiamo uno swift loop, selezioniamo il comando scala con **R**, 
+Aggiungiamo alcuni loop con _swift loop_, ed iniziamo a procedere come mostrato nelle immagini qui sotto: dopo aver messo la vista frontale con **F**, selezionando i vertici che giacciono su di un piano orizzontale, li scaliamo lungo l'asse x con *R*, mettiamo la vista laterale con **L**, ripetiamo l'operazione scalando lungo l'asse x.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/6_a%20mod%20vertex%20scalo%20da%20f%20lungo%20x.PNG?raw=true) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/6_a%20scalo%20da%20l%20lungo%20x.PNG?raw=true) 
+
+Passiamo dunque ad un'altra serie di vertici complanari proseguendo nello stesso modo. E' possibile usare il comando _move_ *W* per spostare lungo l'asse z i vertici (tutti insieme) per raggiungere la posizione desiderata, come mostrato.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/6_b%20move.PNG) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/6_b%20scalo.PNG) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/6_b%20scalo%20f.PNG)
+
+Il risultato finale dovrebbe essere simile a questo:
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/6_risultato%20fronte.PNG) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/6_risultato%20lato.PNG) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/6_risultato%20prosp.PNG)
+
+## 7. Modellazione del collo.
+
