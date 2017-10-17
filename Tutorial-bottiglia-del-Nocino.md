@@ -97,3 +97,18 @@ Il risultato finale dovrebbe essere simile a questo:
 
 ## 7. Modellazione del collo.
 
+A questo punto procediamo nella modellazione del collo come fatto per il corpo della bottiglia. 
+
+Dato che non abbiamo ancora il solido su cui lavorare, procediamo selezionando la faccia in corrispondenza dell'inizio del collo e la estrudiamo (**X** e poi digitare _extrude_), dopodiché aggiungiamo loops, li scaliamo e li muoviamo fino ad ottenere un risultato soddisfacente.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/7_%20estrudo%20collo.PNG) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/7_collo%20e%20tappo.PNG)
+
+La bottiglia modellata finora si presenta in questo modo dopo aver applicato il _turbosmooth_:
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/8_risultato%20semplice.PNG)
+
+## 8. Tappo.
+
+Il risultato ottenuto finora è già una rappresentazione abbastanza accurata e fedele della bottiglia del Nocino, come si può vedere nell'immagine a sinistra. Dalle foto non è ben evidente, ma nella realtà si può osservare che il tappo ha delle piccole sporgenze che ho deciso di provare a realizzare. Ho quindi modellato a parte il nuovo tappo più dettagliato e lo ho poi scalato e posizionato al suo posto, eliminando il vecchio tappo (foto a destra).
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/8_collo%20semplice.PNG) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/8_tappo%20complesso.PNG)
