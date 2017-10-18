@@ -141,6 +141,6 @@ Applichiamo il modifier _turbosmooth_ dando due iterazioni.
 
 ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/16_turbosmooth.PNG)
 
-Non resta che posizionare e scalare adeguatamente il tappo, avendo cura di eliminarne la vecchia versione.
+Non resta che posizionare e scalare adeguatamente il tappo, avendo cura di eliminarne la vecchia versione e di unire le due parti con _attach_.
 
 ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/40_finale.PNG)
