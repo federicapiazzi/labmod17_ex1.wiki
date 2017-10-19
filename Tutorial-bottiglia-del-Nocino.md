@@ -109,9 +109,9 @@ La bottiglia modellata finora si presenta in questo modo dopo aver applicato il 
 
 ## 8. Tappo.
 
-Il risultato ottenuto finora è già una rappresentazione abbastanza accurata e fedele della bottiglia del Nocino, come si può vedere nell'immagine a sinistra. Dalle foto non è ben evidente, ma nella realtà si può osservare che il tappo ha delle piccole sporgenze che ho deciso di provare a realizzare. Ho quindi modellato a parte il nuovo tappo più dettagliato e lo ho poi scalato e posizionato al suo posto, eliminando il vecchio tappo (foto a destra).
+Il risultato ottenuto finora è già una rappresentazione abbastanza accurata e fedele della bottiglia del Nocino, come si può vedere nella prima immagine qui sotto. Dalle foto di riferimento usate per modellare non è ben evidente, ma nella realtà si può osservare che il tappo ha delle piccole sporgenze che ho deciso di provare a realizzare. Ho quindi modellato a parte il nuovo tappo più dettagliato e lo ho poi scalato e posizionato al suo posto, eliminando il vecchio tappo.
 
-![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/8_collo%20semplice.PNG) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/8_tappo%20complesso.PNG)
+![Tappo vecchio](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/8_collo%20semplice.PNG) ![Tappo nuovo](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/8_tappo%20complesso.PNG)
 
 Iniziamo inserendo in un punto a caso (in modo che non si sovrapponga alla bottiglia) un cilindro di dimensioni a piacere con 48 lati. 
 
