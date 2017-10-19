@@ -129,7 +129,7 @@ In modalità _border_ selezioniamo i due buchi e li riempiamo con _cap_. Dopodic
 
 ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/14_cap%20e%20support%20loops.PNG)
 
-`Nel caso in cui l'operazione _cap_ non vada a buon fine, procediamo selezionando tutti i vertici e utilizziamo _weld_, partendo da un valore basso ed aumentandolo mano a mano fino a poco prima di cambiare la forma del solido, per unire i vertici che stanno creando problemi. ` 
+> Nel caso in cui l'operazione _cap_ non vada a buon fine, procediamo selezionando tutti i vertici e utilizziamo _weld_, partendo da un valore basso ed aumentandolo mano a mano fino a poco prima di cambiare la forma del solido, per unire i vertici che stanno creando problemi.
 
 ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/14_problema%20risolto.PNG)
 
