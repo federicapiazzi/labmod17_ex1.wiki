@@ -107,7 +107,24 @@ La bottiglia modellata finora si presenta in questo modo dopo aver applicato il 
 
 ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/8_risultato%20semplice.PNG)
 
-## 8. Tappo.
+## 8. Modifica della base.
+
+Come possiamo notare dall'immagine sottostante, la base ha un problema: c'è un ngon centrale e non ci sono abbastanza loop di supporto, quindi si crea una deformazione.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/1_modello%20deformato.PNG?raw=true)
+
+Procediamo dunque a visualizzare la bottiglia da sotto con *B* dopo aver eliminato il _turbosmooth_ ed aver inserito un nuovo _edit poly_. Ci si presenta una situazione di questo tipo. Procediamo dunque aggiungendo con _swift loop_ dei loops di supporto nella parte del corpo, e con il comando _inset_ andiamo a creare dei quads alla base.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/2_ngon.PNG?raw=true) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/3_step%201.PNG?raw=true)
+
+Ora andiamo a selezionare a due a due tutti i vertici del poligono centrale e li uniamo con _connect_. Per finire colleghiamo i due vertici alle estremità di destra e sinistra con _cut_. Applicando il _turbosmooth_ nuovamente possiamo vedere che la forma è ora molto migliorata.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/4_risultato.PNG?raw=true) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/5_risultato%20turbosmooth.PNG?raw=true)
+
+Se ti interessa provare un'altra soluzione per eliminare l'ngon trasformandolo in quads puoi andare a vedere [in questa cartella](https://github.com/federicapiazzi/labmod17_ex1/tree/master/various) dove ho postato degli screenshots delle due soluzioni che ho provato.
+
+
+## 9. Tappo.
 
 Il risultato ottenuto finora è già una rappresentazione abbastanza accurata e fedele della bottiglia del Nocino, come si può vedere nella prima immagine qui sotto. Dalle foto di riferimento usate per modellare non è ben evidente, ma nella realtà si può osservare che il tappo ha delle piccole sporgenze che ho deciso di provare a realizzare. Ho quindi modellato a parte il nuovo tappo più dettagliato e lo ho poi scalato e posizionato al suo posto, eliminando il vecchio tappo.
 
@@ -144,3 +161,5 @@ Applichiamo il modifier _turbosmooth_ dando due iterazioni.
 Non resta che posizionare e scalare adeguatamente il tappo, avendo cura di eliminarne la vecchia versione e di unire le due parti con _attach_.
 
 ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/40_finale.PNG)
+
+## Fine.
