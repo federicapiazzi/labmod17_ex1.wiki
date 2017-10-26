@@ -113,13 +113,21 @@ Come possiamo notare dall'immagine sottostante, la base ha un problema: c'è un 
 
 ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/1_modello%20deformato.PNG?raw=true)
 
-Procediamo dunque a visualizzare la bottiglia da sotto con *B* dopo aver eliminato il _turbosmooth_ ed aver inserito un nuovo _edit poly_. Ci si presenta una situazione di questo tipo. Procediamo dunque aggiungendo con _swift loop_ dei loops di supporto nella parte del corpo, e con il comando _inset_ andiamo a creare dei quads alla base.
+Procediamo dunque a visualizzare la bottiglia da sotto con *B* dopo aver eliminato il _turbosmooth_ ed aver inserito un nuovo _edit poly_. Ci si presenta una situazione di questo tipo. 
 
-![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/2_ngon.PNG?raw=true) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/3_step%201.PNG?raw=true)
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/2_ngon.PNG?raw=true) 
 
-Ora andiamo a selezionare a due a due tutti i vertici del poligono centrale e li uniamo con _connect_. Per finire colleghiamo i due vertici alle estremità di destra e sinistra con _cut_. Applicando il _turbosmooth_ nuovamente possiamo vedere che la forma è ora molto migliorata.
+Procediamo dunque aggiungendo con _swift loop_ dei loops di supporto nella parte del corpo, e con il comando _inset_ andiamo a creare dei quads alla base.
 
-![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/4_risultato.PNG?raw=true) ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/5_risultato%20turbosmooth.PNG?raw=true)
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/3_step%201.PNG?raw=true)
+
+Ora andiamo a selezionare a due a due tutti i vertici del poligono centrale e li uniamo con _connect_. Per finire colleghiamo i due vertici alle estremità di destra e sinistra con _cut_.
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/4_risultato.PNG?raw=true)
+
+Applicando il _turbosmooth_ nuovamente possiamo vedere che la forma è ora molto migliorata. 
+
+![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/improvements/5_risultato%20turbosmooth.PNG?raw=true)
 
 Se ti interessa provare un'altra soluzione per eliminare l'ngon trasformandolo in quads puoi andare a vedere [in questa cartella](https://github.com/federicapiazzi/labmod17_ex1/tree/master/various) dove ho postato degli screenshots delle due soluzioni che ho provato.
 
