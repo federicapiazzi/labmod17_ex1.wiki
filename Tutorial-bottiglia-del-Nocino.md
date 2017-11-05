@@ -171,3 +171,5 @@ Non resta che posizionare e scalare adeguatamente il tappo, avendo cura di elimi
 ![](https://github.com/federicapiazzi/labmod17_ex1/blob/master/img/tutorial/40_finale.PNG)
 
 ## Fine.
+
+💃💃💃
